@@ -1,2 +1,6 @@
-# Screeing-note
-Screening Note is an AI-powered meeting assistant that joins meetings, captures conversations, and automatically generates structured notes for easy review and sharing.
+# Screening Note
+
+A Next.js app built using:
+- Next.js 16
+- shadcn/ui
+- Clerk
